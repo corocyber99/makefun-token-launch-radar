@@ -1,0 +1,5141 @@
+{
+  "meta": {
+    "source": "public DefiLlama endpoint https://api.llama.fi/protocols (no sealed snapshot found)",
+    "generatedAt": "2026-12-10T18:11:50.326Z",
+    "protocolsScanned": 9221,
+    "watchlistTotal": 1396
+  },
+  "rows": [
+    {
+      "rank": 1,
+      "slug": "tydro",
+      "name": "Tydro",
+      "category": "Lending",
+      "chains": [
+        "Ink"
+      ],
+      "tvlUsd": 538849410,
+      "change1dPct": 0.24,
+      "change7dPct": 0.66,
+      "audits": 0,
+      "url": "https://tydro.com/",
+      "twitter": "tydrohq",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 174544322,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 49.1,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 2,
+      "slug": "usdd",
+      "name": "USDD",
+      "category": "CDP",
+      "chains": [
+        "Tron",
+        "Ethereum",
+        "Binance"
+      ],
+      "tvlUsd": 942574192,
+      "change1dPct": 2.82,
+      "change7dPct": 7.58,
+      "audits": 0,
+      "url": "https://usdd.io/",
+      "twitter": "usddio",
+      "categoryMultiple": 0.196,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 184448665,
+      "impliedValueNote": "TVL x 0.20 (median mcap/TVL of tokenized CDP protocols, clamped 0.15-3)",
+      "score": 55.3,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 3,
+      "slug": "bittensor-dtao",
+      "name": "Bittensor dTAO",
+      "category": "Dexs",
+      "chains": [
+        "Bittensor"
+      ],
+      "tvlUsd": 252412640,
+      "change1dPct": -2.82,
+      "change7dPct": -16.46,
+      "audits": 0,
+      "url": "https://bittensor.com",
+      "twitter": "opentensor",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 95869353,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 41.5,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -16.5% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 4,
+      "slug": "r25",
+      "name": "R25",
+      "category": "RWA",
+      "chains": [
+        "Pharos",
+        "Sui"
+      ],
+      "tvlUsd": 196585580,
+      "change1dPct": 0.02,
+      "change7dPct": 0.26,
+      "audits": 0,
+      "url": "https://www.r25.xyz/",
+      "twitter": "R25Official",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 62314066,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 45.4,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 5,
+      "slug": "zircuit-staking",
+      "name": "Zircuit Staking",
+      "category": "Farm",
+      "chains": [
+        "Ethereum",
+        "Zircuit"
+      ],
+      "tvlUsd": 35275475,
+      "change1dPct": -2.84,
+      "change7dPct": -8.04,
+      "audits": 0,
+      "url": "https://app.zircuit.com/liquidity-hub",
+      "twitter": "ZircuitL2",
+      "categoryMultiple": 3,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 105826425,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Farm protocols, clamped 0.15-3)",
+      "score": 43.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 6,
+      "slug": "curvance",
+      "name": "Curvance",
+      "category": "Lending",
+      "chains": [
+        "Monad"
+      ],
+      "tvlUsd": 128506644,
+      "change1dPct": 0.13,
+      "change7dPct": -4.04,
+      "audits": 0,
+      "url": "https://app.curvance.com",
+      "twitter": "Curvance",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 41625925,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 41.1,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 7,
+      "slug": "ember",
+      "name": "Ember",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "Sui",
+        "Base",
+        "Pharos",
+        "Monad",
+        "Arbitrum",
+        "Binance"
+      ],
+      "tvlUsd": 106039944,
+      "change1dPct": 2.03,
+      "change7dPct": -1.55,
+      "audits": 0,
+      "url": "https://ember.so/",
+      "twitter": "EmberProtocol",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 33612740,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 48.2,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 8,
+      "slug": "valos",
+      "name": "Valos",
+      "category": "RWA",
+      "chains": [
+        "Monad"
+      ],
+      "tvlUsd": 106858120,
+      "change1dPct": -0.02,
+      "change7dPct": 0.17,
+      "audits": 0,
+      "url": "https://valos.io/",
+      "twitter": "Valos_io",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 33872088,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 41.2,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 9,
+      "slug": "lofty",
+      "name": "Lofty",
+      "category": "RWA",
+      "chains": [
+        "Algorand"
+      ],
+      "tvlUsd": 101508331,
+      "change1dPct": -0.02,
+      "change7dPct": 0.06,
+      "audits": 0,
+      "url": "https://www.lofty.ai",
+      "twitter": "lofty_ai",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 32176301,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 40.9,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 10,
+      "slug": "symbiotic",
+      "name": "Symbiotic",
+      "category": "Collateral Markets",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 176561853,
+      "change1dPct": -4.25,
+      "change7dPct": -13.38,
+      "audits": 0,
+      "url": "https://symbiotic.fi",
+      "twitter": "symbioticfi",
+      "categoryMultiple": 0.289,
+      "peerCount": 0,
+      "confidence": "low",
+      "impliedFdvUsd": 51013735,
+      "impliedValueNote": "TVL x 0.29 (median mcap/TVL of tokenized Collateral Markets protocols, clamped 0.15-3)",
+      "score": 40.1,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -13.4% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 11,
+      "slug": "katana-pre-launch",
+      "name": "Katana Pre-Launch",
+      "category": "Farm",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 16445936,
+      "change1dPct": -0.93,
+      "change7dPct": -2.37,
+      "audits": 0,
+      "url": "https://app.katana.network/",
+      "twitter": "katana",
+      "categoryMultiple": 3,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 49337807,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Farm protocols, clamped 0.15-3)",
+      "score": 40,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 12,
+      "slug": "risex",
+      "name": "RISEx",
+      "category": "Derivatives",
+      "chains": [
+        "RISE"
+      ],
+      "tvlUsd": 19231963,
+      "change1dPct": -0.96,
+      "change7dPct": -9.16,
+      "audits": 0,
+      "url": "https://www.rise.trade/en",
+      "twitter": "risextrade",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 23251899,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 35.1,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 13,
+      "slug": "decibel",
+      "name": "Decibel",
+      "category": "Derivatives",
+      "chains": [
+        "Aptos"
+      ],
+      "tvlUsd": 19333756,
+      "change1dPct": -33.41,
+      "change7dPct": -33.96,
+      "audits": 0,
+      "url": "https://app.decibel.trade/trade",
+      "twitter": "DecibelTrade",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 23374969,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 32.4,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "TVL down -34.0% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 14,
+      "slug": "shift-defi",
+      "name": "Shift DeFi",
+      "category": "Yield",
+      "chains": [
+        "Ethereum",
+        "Base"
+      ],
+      "tvlUsd": 102916569,
+      "change1dPct": 0,
+      "change7dPct": 32.5,
+      "audits": 0,
+      "url": "https://shiftdefi.com/",
+      "twitter": "Shift_DeFi",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 15437485,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 49.5,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 15,
+      "slug": "lightning-network",
+      "name": "Lightning Network",
+      "category": "Payments",
+      "chains": [
+        "Bitcoin"
+      ],
+      "tvlUsd": 142548878,
+      "change1dPct": -6.7,
+      "change7dPct": -11.31,
+      "audits": 0,
+      "url": "https://lightning.network/",
+      "twitter": "",
+      "categoryMultiple": 0.201,
+      "peerCount": 2,
+      "confidence": "low",
+      "impliedFdvUsd": 28628217,
+      "impliedValueNote": "TVL x 0.20 (median mcap/TVL of tokenized Payments protocols, clamped 0.15-3)",
+      "score": 39.1,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -11.3% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 16,
+      "slug": "tori-finance",
+      "name": "Tori Finance",
+      "category": "Basis Trading",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 71628651,
+      "change1dPct": -0.33,
+      "change7dPct": -1.76,
+      "audits": 0,
+      "url": "https://tori.finance/",
+      "twitter": "tori_finance",
+      "categoryMultiple": 0.265,
+      "peerCount": 5,
+      "confidence": "medium",
+      "impliedFdvUsd": 18951614,
+      "impliedValueNote": "TVL x 0.26 (median mcap/TVL of tokenized Basis Trading protocols, clamped 0.15-3)",
+      "score": 38.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 17,
+      "slug": "current",
+      "name": "Current",
+      "category": "Lending",
+      "chains": [
+        "Sui"
+      ],
+      "tvlUsd": 46048443,
+      "change1dPct": 9.66,
+      "change7dPct": 8.73,
+      "audits": 0,
+      "url": "https://www.current.finance/",
+      "twitter": "CurrentSUI",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 14916030,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 39.3,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 18,
+      "slug": "flux-finance",
+      "name": "Flux Finance",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 43211068,
+      "change1dPct": 0.01,
+      "change7dPct": -0.14,
+      "audits": 0,
+      "url": "https://fluxfinance.com",
+      "twitter": "FluxDeFi",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 13996947,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 36.8,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 19,
+      "slug": "axis",
+      "name": "Axis",
+      "category": "Basis Trading",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 63655030,
+      "change1dPct": -2.12,
+      "change7dPct": -17.42,
+      "audits": 0,
+      "url": "https://axis.to",
+      "twitter": "AxisFDN",
+      "categoryMultiple": 0.265,
+      "peerCount": 5,
+      "confidence": "medium",
+      "impliedFdvUsd": 16841941,
+      "impliedValueNote": "TVL x 0.26 (median mcap/TVL of tokenized Basis Trading protocols, clamped 0.15-3)",
+      "score": 34.1,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -17.4% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 20,
+      "slug": "communityv3",
+      "name": "CommunityV3",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 33841385,
+      "change1dPct": -2.35,
+      "change7dPct": -9.62,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 12853365,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 33.6,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 21,
+      "slug": "project-x",
+      "name": "Project X",
+      "category": "Dexs",
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "tvlUsd": 32411726,
+      "change1dPct": -0.12,
+      "change7dPct": -1.58,
+      "audits": 0,
+      "url": "https://www.prjx.com",
+      "twitter": "prjx_hl",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 12310363,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 35.4,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 22,
+      "slug": "fira",
+      "name": "Fira",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 33864947,
+      "change1dPct": 0.02,
+      "change7dPct": 37.85,
+      "audits": 0,
+      "url": "https://www.fira.money/",
+      "twitter": "Fira_Lend",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 10969547,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 45.2,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 23,
+      "slug": "legion",
+      "name": "Legion",
+      "category": "Launchpad",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 4313329,
+      "change1dPct": 3.17,
+      "change7dPct": 9.24,
+      "audits": 0,
+      "url": "https://legion.cc",
+      "twitter": "legiondotcc",
+      "categoryMultiple": 3,
+      "peerCount": 3,
+      "confidence": "medium",
+      "impliedFdvUsd": 12939986,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Launchpad protocols, clamped 0.15-3)",
+      "score": 36.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 24,
+      "slug": "3f",
+      "name": "3F",
+      "category": "Leveraged Farming",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 45544490,
+      "change1dPct": 0,
+      "change7dPct": 1.41,
+      "audits": 0,
+      "url": "https://www.3f.xyz/",
+      "twitter": "3f_xyz",
+      "categoryMultiple": 0.346,
+      "peerCount": 2,
+      "confidence": "low",
+      "impliedFdvUsd": 15778875,
+      "impliedValueNote": "TVL x 0.35 (median mcap/TVL of tokenized Leveraged Farming protocols, clamped 0.15-3)",
+      "score": 37.6,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 25,
+      "slug": "predict-fun",
+      "name": "Predict Fun",
+      "category": "Prediction Market",
+      "chains": [
+        "Binance",
+        "Blast"
+      ],
+      "tvlUsd": 7814617,
+      "change1dPct": -12.4,
+      "change7dPct": -9.24,
+      "audits": 0,
+      "url": "https://predict.fun",
+      "twitter": "predictdotfun",
+      "categoryMultiple": 1.488,
+      "peerCount": 3,
+      "confidence": "medium",
+      "impliedFdvUsd": 11629838,
+      "impliedValueNote": "TVL x 1.49 (median mcap/TVL of tokenized Prediction Market protocols, clamped 0.15-3)",
+      "score": 33.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 26,
+      "slug": "anemoy-capital",
+      "name": "Anemoy Capital",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Celo"
+      ],
+      "tvlUsd": 26990501,
+      "change1dPct": 0.01,
+      "change7dPct": -2.74,
+      "audits": 0,
+      "url": "https://www.anemoy.io",
+      "twitter": "anemoycapital",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 8555500,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 36.4,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 27,
+      "slug": "xrpl-dex",
+      "name": "XRPL DEX",
+      "category": "Dexs",
+      "chains": [
+        "Ripple"
+      ],
+      "tvlUsd": 23250361,
+      "change1dPct": -2.05,
+      "change7dPct": -13.26,
+      "audits": 0,
+      "url": "https://xrpl.org/",
+      "twitter": "RippleXDev",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 8830766,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 30.9,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -13.3% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 28,
+      "slug": "antarctic",
+      "name": "Antarctic",
+      "category": "Derivatives",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvlUsd": 8247866,
+      "change1dPct": -1.15,
+      "change7dPct": -2.34,
+      "audits": 0,
+      "url": "https://www.antarctic.exchange/",
+      "twitter": "Antarctic_EX",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 9971866,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 32.8,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 29,
+      "slug": "bulk",
+      "name": "BULK",
+      "category": "Derivatives",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 7548675,
+      "change1dPct": 0.63,
+      "change7dPct": 7.15,
+      "audits": 0,
+      "url": "https://www.bulk.trade/",
+      "twitter": "bulktrade",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 9126527,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 34.7,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 30,
+      "slug": "bisonfi",
+      "name": "BisonFi",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 20247880,
+      "change1dPct": -1.12,
+      "change7dPct": -3.23,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 7690388,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 32.7,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 31,
+      "slug": "flap-sh",
+      "name": "Flap sh",
+      "category": "Launchpad",
+      "chains": [
+        "Binance",
+        "Robinhood Chain",
+        "X Layer",
+        "Base",
+        "Monad"
+      ],
+      "tvlUsd": 2679774,
+      "change1dPct": -2.29,
+      "change7dPct": -9.93,
+      "audits": 0,
+      "url": "",
+      "twitter": "flapdotsh",
+      "categoryMultiple": 3,
+      "peerCount": 3,
+      "confidence": "medium",
+      "impliedFdvUsd": 8039321,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Launchpad protocols, clamped 0.15-3)",
+      "score": 34.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 32,
+      "slug": "mezo-earn",
+      "name": "Mezo Earn",
+      "category": "Governance Incentives",
+      "chains": [
+        "Mezo"
+      ],
+      "tvlUsd": 37931201,
+      "change1dPct": -2.93,
+      "change7dPct": -9.78,
+      "audits": 0,
+      "url": "https://mezo.org/earn/lock",
+      "twitter": "MezoNetwork",
+      "categoryMultiple": 0.289,
+      "peerCount": 0,
+      "confidence": "low",
+      "impliedFdvUsd": 10959402,
+      "impliedValueNote": "TVL x 0.29 (median mcap/TVL of tokenized Governance Incentives protocols, clamped 0.15-3)",
+      "score": 33.6,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 33,
+      "slug": "noon",
+      "name": "Noon",
+      "category": "Yield",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Sui",
+        "Berachain",
+        "Starknet",
+        "Hyperliquid L1",
+        "TAC",
+        "Sophon",
+        "zkSync Era"
+      ],
+      "tvlUsd": 38174819,
+      "change1dPct": 0.6,
+      "change7dPct": -1.32,
+      "audits": 0,
+      "url": "https://app.noon.capital",
+      "twitter": "noon_capital",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 5726223,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 43.8,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 34,
+      "slug": "firelight",
+      "name": "Firelight",
+      "category": "Insurance",
+      "chains": [
+        "Flare"
+      ],
+      "tvlUsd": 38044543,
+      "change1dPct": -2.93,
+      "change7dPct": -20.53,
+      "audits": 0,
+      "url": "https://firelight.finance/",
+      "twitter": "Firelightfi",
+      "categoryMultiple": 0.289,
+      "peerCount": 0,
+      "confidence": "low",
+      "impliedFdvUsd": 10992149,
+      "impliedValueNote": "TVL x 0.29 (median mcap/TVL of tokenized Insurance protocols, clamped 0.15-3)",
+      "score": 31.1,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -20.5% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 35,
+      "slug": "four.meme",
+      "name": "four.meme",
+      "category": "Launchpad",
+      "chains": [
+        "Binance"
+      ],
+      "tvlUsd": 2615467,
+      "change1dPct": -4.18,
+      "change7dPct": -15.98,
+      "audits": 0,
+      "url": "https://four.meme",
+      "twitter": "four_meme_",
+      "categoryMultiple": 3,
+      "peerCount": 3,
+      "confidence": "medium",
+      "impliedFdvUsd": 7846402,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Launchpad protocols, clamped 0.15-3)",
+      "score": 27.8,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -16.0% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 36,
+      "slug": "yuzu-money",
+      "name": "Yuzu Money",
+      "category": "Yield",
+      "chains": [
+        "Plasma",
+        "Ethereum",
+        "Monad"
+      ],
+      "tvlUsd": 40116696,
+      "change1dPct": 0.17,
+      "change7dPct": -16.16,
+      "audits": 0,
+      "url": "https://app.yuzu.money",
+      "twitter": "YuzuMoneyX",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 6017504,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 34.1,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -16.2% in 7d",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 37,
+      "slug": "40-acres",
+      "name": "40 Acres",
+      "category": "Lending",
+      "chains": [
+        "Base",
+        "Avalanche",
+        "Optimism"
+      ],
+      "tvlUsd": 18656433,
+      "change1dPct": -5.24,
+      "change7dPct": -12.94,
+      "audits": 0,
+      "url": "https://www.40acres.finance/",
+      "twitter": "40acres_Finance",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 6043199,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 32.1,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "TVL down -12.9% in 7d",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 38,
+      "slug": "manta-cedefi",
+      "name": "Manta CeDeFi",
+      "category": "Basis Trading",
+      "chains": [
+        "Manta"
+      ],
+      "tvlUsd": 26196075,
+      "change1dPct": -0.17,
+      "change7dPct": -0.41,
+      "audits": 0,
+      "url": "https://cedefi.manta.network",
+      "twitter": "MantaNetwork",
+      "categoryMultiple": 0.265,
+      "peerCount": 5,
+      "confidence": "medium",
+      "impliedFdvUsd": 6930996,
+      "impliedValueNote": "TVL x 0.26 (median mcap/TVL of tokenized Basis Trading protocols, clamped 0.15-3)",
+      "score": 34.1,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 39,
+      "slug": "powh3d",
+      "name": "PoWH3D",
+      "category": "Farm",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 2927020,
+      "change1dPct": -3.11,
+      "change7dPct": -8.36,
+      "audits": 0,
+      "url": "",
+      "twitter": "PoWH3D",
+      "categoryMultiple": 3,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 8781060,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Farm protocols, clamped 0.15-3)",
+      "score": 30.3,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 40,
+      "slug": "plasma-one",
+      "name": "Plasma One",
+      "category": "Crypto Card Issuer",
+      "chains": [
+        "Plasma"
+      ],
+      "tvlUsd": 29529794,
+      "change1dPct": -1.1,
+      "change7dPct": -9.58,
+      "audits": 0,
+      "url": "https://www.plasma.to/one",
+      "twitter": "Plasma",
+      "categoryMultiple": 0.289,
+      "peerCount": 0,
+      "confidence": "low",
+      "impliedFdvUsd": 8531996,
+      "impliedValueNote": "TVL x 0.29 (median mcap/TVL of tokenized Crypto Card Issuer protocols, clamped 0.15-3)",
+      "score": 32.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 41,
+      "slug": "origami-finance",
+      "name": "Origami Finance",
+      "category": "Leveraged Farming",
+      "chains": [
+        "Ethereum",
+        "Plasma",
+        "Berachain"
+      ],
+      "tvlUsd": 22820015,
+      "change1dPct": -2.87,
+      "change7dPct": -6.74,
+      "audits": 0,
+      "url": "",
+      "twitter": "origami_fi",
+      "categoryMultiple": 0.346,
+      "peerCount": 2,
+      "confidence": "low",
+      "impliedFdvUsd": 7905987,
+      "impliedValueNote": "TVL x 0.35 (median mcap/TVL of tokenized Leveraged Farming protocols, clamped 0.15-3)",
+      "score": 34.7,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 42,
+      "slug": "stargate",
+      "name": "StarGate",
+      "category": "Farm",
+      "chains": [
+        "VeChain"
+      ],
+      "tvlUsd": 2717177,
+      "change1dPct": -3.45,
+      "change7dPct": -12.24,
+      "audits": 0,
+      "url": "https://stargate.vechain.org/",
+      "twitter": "vechainofficial",
+      "categoryMultiple": 3,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 8151530,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Farm protocols, clamped 0.15-3)",
+      "score": 29,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -12.2% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 43,
+      "slug": "agni-finance",
+      "name": "Agni Finance",
+      "category": "Dexs",
+      "chains": [
+        "Mantle"
+      ],
+      "tvlUsd": 12690842,
+      "change1dPct": -1.23,
+      "change7dPct": -11.62,
+      "audits": 0,
+      "url": "https://agni.finance/",
+      "twitter": "Agnidex",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 4820134,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 28.4,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -11.6% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 44,
+      "slug": "evedex",
+      "name": "Evedex",
+      "category": "Derivatives",
+      "chains": [
+        "Arbitrum",
+        "Eventum"
+      ],
+      "tvlUsd": 4234068,
+      "change1dPct": -0.89,
+      "change7dPct": 16.84,
+      "audits": 0,
+      "url": "https://invite.evedex.com",
+      "twitter": "EVEDEX",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 5119089,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 35.7,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 45,
+      "slug": "paimon",
+      "name": "Paimon",
+      "category": "RWA",
+      "chains": [
+        "Binance"
+      ],
+      "tvlUsd": 14155533,
+      "change1dPct": -0.02,
+      "change7dPct": 0.15,
+      "audits": 0,
+      "url": "https://paimon.finance/",
+      "twitter": "Paimon_Finance",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 4487047,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 31.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 46,
+      "slug": "fstswap",
+      "name": "FstSwap",
+      "category": "Dexs",
+      "chains": [
+        "Binance"
+      ],
+      "tvlUsd": 11234237,
+      "change1dPct": 0.88,
+      "change7dPct": 2.78,
+      "audits": 0,
+      "url": "",
+      "twitter": "FstSwapbright",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 4266898,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 31.4,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 47,
+      "slug": "vesu",
+      "name": "Vesu",
+      "category": "Lending",
+      "chains": [
+        "Starknet"
+      ],
+      "tvlUsd": 13178146,
+      "change1dPct": -3.66,
+      "change7dPct": -1.97,
+      "audits": 0,
+      "url": "https://www.vesu.xyz",
+      "twitter": "vesuxyz",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 4268670,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 30.7,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 48,
+      "slug": "alphax",
+      "name": "AlphaX",
+      "category": "Derivatives",
+      "chains": [
+        "Binance",
+        "Ethereum",
+        "Tron",
+        "Arbitrum"
+      ],
+      "tvlUsd": 3907217,
+      "change1dPct": 0.14,
+      "change7dPct": 7.38,
+      "audits": 0,
+      "url": "https://alphax.com/",
+      "twitter": "AlphaX_DEX",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 4723917,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 35.4,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 49,
+      "slug": "flex",
+      "name": "Flex",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 11654736,
+      "change1dPct": -1.13,
+      "change7dPct": 156.62,
+      "audits": 0,
+      "url": "https://flexmeow.com/",
+      "twitter": "flexmeow",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 3775207,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 40.6,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 50,
+      "slug": "defa-by-invoicemate",
+      "name": "Defa By InvoiceMate",
+      "category": "RWA",
+      "chains": [
+        "Starknet",
+        "Stellar",
+        "ZIGChain"
+      ],
+      "tvlUsd": 12338221,
+      "change1dPct": 0,
+      "change7dPct": 0.01,
+      "audits": 0,
+      "url": "https://imdefa.com/",
+      "twitter": "defaprimitive",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 3910993,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 33.3,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 51,
+      "slug": "wildcat-protocol",
+      "name": "Wildcat Protocol",
+      "category": "Uncollateralized Lending",
+      "chains": [
+        "Ethereum",
+        "Plasma"
+      ],
+      "tvlUsd": 7463074,
+      "change1dPct": 44.3,
+      "change7dPct": -20.95,
+      "audits": 0,
+      "url": "https://wildcat.finance",
+      "twitter": "WildcatFi",
+      "categoryMultiple": 0.929,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 6930934,
+      "impliedValueNote": "TVL x 0.93 (median mcap/TVL of tokenized Uncollateralized Lending protocols, clamped 0.15-3)",
+      "score": 27.7,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -21.0% in 7d",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 52,
+      "slug": "stellar-dex",
+      "name": "Stellar DEX",
+      "category": "Dexs",
+      "chains": [
+        "Stellar"
+      ],
+      "tvlUsd": 10178528,
+      "change1dPct": -4.32,
+      "change7dPct": -8.63,
+      "audits": 0,
+      "url": "https://developers.stellar.org/docs/learn/fundamentals/liquidity-on-stellar-sdex-liquidity-pools",
+      "twitter": "StellarOrg",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 3865927,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 28.1,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 53,
+      "slug": "bumpin-trade",
+      "name": "Bumpin Trade",
+      "category": "Derivatives",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 3623066,
+      "change1dPct": -1.24,
+      "change7dPct": -2.88,
+      "audits": 0,
+      "url": "https://www.bumpin.trade/",
+      "twitter": "BumpinTrade",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 4380373,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 28.7,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 54,
+      "slug": "temple",
+      "name": "Temple",
+      "category": "Dexs",
+      "chains": [
+        "Canton"
+      ],
+      "tvlUsd": 8762505,
+      "change1dPct": -3.59,
+      "change7dPct": 1.2,
+      "audits": 0,
+      "url": "https://templedigitalgroup.com/",
+      "twitter": "temple_ny",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 3328105,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 29.8,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 55,
+      "slug": "tessera-v",
+      "name": "Tessera V",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 8552047,
+      "change1dPct": -1.97,
+      "change7dPct": -6.18,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 3248170,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 27.9,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 56,
+      "slug": "fomo3d",
+      "name": "Fomo3D",
+      "category": "Farm",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 1715091,
+      "change1dPct": -3.89,
+      "change7dPct": -9.07,
+      "audits": 0,
+      "url": "",
+      "twitter": "FOMO_3D",
+      "categoryMultiple": 3,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 5145272,
+      "impliedValueNote": "TVL x 3.00 (median mcap/TVL of tokenized Farm protocols, clamped 0.15-3)",
+      "score": 27.6,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 57,
+      "slug": "manifest-trade",
+      "name": "Manifest Trade",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 8192021,
+      "change1dPct": -4.72,
+      "change7dPct": -11.4,
+      "audits": 0,
+      "url": "https://manifest.trade/",
+      "twitter": "ManifestTrade",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 3111428,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 26.3,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -11.4% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 58,
+      "slug": "binaryx-platform",
+      "name": "Binaryx Platform",
+      "category": "RWA",
+      "chains": [
+        "Polygon"
+      ],
+      "tvlUsd": 9011998,
+      "change1dPct": -0.01,
+      "change7dPct": 0.06,
+      "audits": 0,
+      "url": "https://www.binaryx.com",
+      "twitter": "BinaryxPlatform",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 2856640,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 29.4,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 59,
+      "slug": "bouncebit-prime",
+      "name": "BounceBit Prime",
+      "category": "Basis Trading",
+      "chains": [
+        "Binance",
+        "Ethereum"
+      ],
+      "tvlUsd": 11447873,
+      "change1dPct": -0.02,
+      "change7dPct": 0.05,
+      "audits": 0,
+      "url": "https://prime.bouncebit.io/",
+      "twitter": "bounce_bit",
+      "categoryMultiple": 0.265,
+      "peerCount": 5,
+      "confidence": "medium",
+      "impliedFdvUsd": 3028895,
+      "impliedValueNote": "TVL x 0.26 (median mcap/TVL of tokenized Basis Trading protocols, clamped 0.15-3)",
+      "score": 31.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 60,
+      "slug": "byreal",
+      "name": "Byreal",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 6936933,
+      "change1dPct": -2.37,
+      "change7dPct": -3.96,
+      "audits": 0,
+      "url": "https://www.byreal.io/",
+      "twitter": "byreal_io",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 2634731,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 27.4,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 61,
+      "slug": "scorch",
+      "name": "Scorch",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 6068490,
+      "change1dPct": -1.2,
+      "change7dPct": 35.98,
+      "audits": 0,
+      "url": " ",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 2304885,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 36.8,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 62,
+      "slug": "fluxion-network",
+      "name": "Fluxion Network",
+      "category": "Dexs",
+      "chains": [
+        "Mantle"
+      ],
+      "tvlUsd": 6659989,
+      "change1dPct": -1.55,
+      "change7dPct": -2.97,
+      "audits": 0,
+      "url": "https://app.fluxion.network/",
+      "twitter": "Fluxion_dex",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 2529544,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 27.5,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 63,
+      "slug": "nuva",
+      "name": "NUVA",
+      "category": "Yield",
+      "chains": [
+        "Provenance",
+        "Ethereum"
+      ],
+      "tvlUsd": 15381079,
+      "change1dPct": 0.02,
+      "change7dPct": 0.17,
+      "audits": 0,
+      "url": "https://nuva.finance",
+      "twitter": "nuvafinance",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 2307162,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 32.4,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 64,
+      "slug": "zoo-finance",
+      "name": "Zoo Finance",
+      "category": "Yield",
+      "chains": [
+        "Binance",
+        "Sei",
+        "Story",
+        "Arbitrum",
+        "Base",
+        "Berachain"
+      ],
+      "tvlUsd": 14441965,
+      "change1dPct": -1.34,
+      "change7dPct": -18.71,
+      "audits": 0,
+      "url": "https://zoofi.io",
+      "twitter": "ZooFinanceIO",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 2166295,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 32.3,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -18.7% in 7d",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 65,
+      "slug": "accountable",
+      "name": "Accountable",
+      "category": "Uncollateralized Lending",
+      "chains": [
+        "Monad",
+        "Arbitrum",
+        "Ethereum",
+        "Citrea",
+        "Robinhood Chain",
+        "Pharos",
+        "Binance",
+        "Base"
+      ],
+      "tvlUsd": 3800718,
+      "change1dPct": 2.87,
+      "change7dPct": -20.8,
+      "audits": 0,
+      "url": "https://accountable.capital/",
+      "twitter": "AccountableData",
+      "categoryMultiple": 0.929,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 3529715,
+      "impliedValueNote": "TVL x 0.93 (median mcap/TVL of tokenized Uncollateralized Lending protocols, clamped 0.15-3)",
+      "score": 32,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -20.8% in 7d",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 66,
+      "slug": "katana-perps",
+      "name": "Katana Perps",
+      "category": "Derivatives",
+      "chains": [
+        "Katana"
+      ],
+      "tvlUsd": 2230357,
+      "change1dPct": -0.96,
+      "change7dPct": -11.37,
+      "audits": 0,
+      "url": "https://perps.katana.network/",
+      "twitter": "katanaperps",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 2696554,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 24.3,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "TVL down -11.4% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 67,
+      "slug": "pascal",
+      "name": "Pascal",
+      "category": "Prediction Market",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 1671575,
+      "change1dPct": -0.56,
+      "change7dPct": 1.02,
+      "audits": 0,
+      "url": "https://www.pascal.trade",
+      "twitter": "pascaldottrade",
+      "categoryMultiple": 1.488,
+      "peerCount": 3,
+      "confidence": "medium",
+      "impliedFdvUsd": 2487665,
+      "impliedValueNote": "TVL x 1.49 (median mcap/TVL of tokenized Prediction Market protocols, clamped 0.15-3)",
+      "score": 27.4,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 68,
+      "slug": "kamui-finance",
+      "name": "Kamui Finance",
+      "category": "RWA",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 5621416,
+      "change1dPct": 31.64,
+      "change7dPct": 27.29,
+      "audits": 0,
+      "url": "https://kamui.finance",
+      "twitter": "KamuiFinance",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 1781887,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 33.9,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 69,
+      "slug": "anyhedge",
+      "name": "AnyHedge",
+      "category": "Derivatives",
+      "chains": [
+        "Bitcoincash"
+      ],
+      "tvlUsd": 1845193,
+      "change1dPct": 0,
+      "change7dPct": 0,
+      "audits": 0,
+      "url": "https://anyhedge.com/",
+      "twitter": "AnyHedge",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 2230882,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 26.2,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 70,
+      "slug": "granite",
+      "name": "Granite",
+      "category": "Lending",
+      "chains": [
+        "Stacks"
+      ],
+      "tvlUsd": 5799509,
+      "change1dPct": -1.49,
+      "change7dPct": -2.89,
+      "audits": 0,
+      "url": "",
+      "twitter": "GraniteBTC",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 1878579,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 26.5,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 71,
+      "slug": "rocksolid-network",
+      "name": "RockSolid Network",
+      "category": "Yield",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 12492708,
+      "change1dPct": -3.22,
+      "change7dPct": -15.79,
+      "audits": 0,
+      "url": "https://rocksolid.network/",
+      "twitter": "rocksolidhq",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 1873906,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 26.1,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -15.8% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 72,
+      "slug": "ostium",
+      "name": "Ostium",
+      "category": "Derivatives",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvlUsd": 1827156,
+      "change1dPct": 2.34,
+      "change7dPct": -0.93,
+      "audits": 0,
+      "url": "https://www.ostium.io/",
+      "twitter": "OstiumLabs",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 2209075,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 25.9,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 73,
+      "slug": "bend",
+      "name": "BEND",
+      "category": "Lending",
+      "chains": [
+        "Berachain"
+      ],
+      "tvlUsd": 6038760,
+      "change1dPct": -1.35,
+      "change7dPct": -25.62,
+      "audits": 0,
+      "url": "https://bend.berachain.com",
+      "twitter": "berachain",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 1956078,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 22.5,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "TVL down -25.6% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 74,
+      "slug": "vena-finance",
+      "name": "Vena Finance",
+      "category": "Lending",
+      "chains": [
+        "Fluent"
+      ],
+      "tvlUsd": 5464913,
+      "change1dPct": 0.02,
+      "change7dPct": -0.12,
+      "audits": 0,
+      "url": "https://vena.finance",
+      "twitter": "venafinance",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 1770197,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 27,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 75,
+      "slug": "monolith-market",
+      "name": "Monolith Market",
+      "category": "CDP",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 9955838,
+      "change1dPct": -0.48,
+      "change7dPct": 1.28,
+      "audits": 0,
+      "url": "https://monolith.market",
+      "twitter": "MonolithMarket",
+      "categoryMultiple": 0.196,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 1948219,
+      "impliedValueNote": "TVL x 0.20 (median mcap/TVL of tokenized CDP protocols, clamped 0.15-3)",
+      "score": 29.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 76,
+      "slug": "fermiswap",
+      "name": "FermiSwap",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 4560142,
+      "change1dPct": -2.96,
+      "change7dPct": -3.05,
+      "audits": 0,
+      "url": " ",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1731997,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 25.6,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 77,
+      "slug": "swan-dao",
+      "name": "Swan DAO",
+      "category": "CDP",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 9443735,
+      "change1dPct": 1.01,
+      "change7dPct": 6.45,
+      "audits": 0,
+      "url": "https://www.swanusd.com/",
+      "twitter": "MonolithMarket",
+      "categoryMultiple": 0.196,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 1848008,
+      "impliedValueNote": "TVL x 0.20 (median mcap/TVL of tokenized CDP protocols, clamped 0.15-3)",
+      "score": 30.6,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 78,
+      "slug": "zerofi",
+      "name": "ZeroFi",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 4340766,
+      "change1dPct": 0.4,
+      "change7dPct": 0,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1648675,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 26.2,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 79,
+      "slug": "stellar-amm",
+      "name": "Stellar AMM",
+      "category": "Dexs",
+      "chains": [
+        "Stellar"
+      ],
+      "tvlUsd": 4337577,
+      "change1dPct": -9.74,
+      "change7dPct": -9.04,
+      "audits": 0,
+      "url": "https://developers.stellar.org/docs/learn/fundamentals/liquidity-on-stellar-sdex-liquidity-pools#automated-market-makers-amms",
+      "twitter": "StellarOrg",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1647464,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 23.9,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 80,
+      "slug": "dano-finance",
+      "name": "Dano Finance",
+      "category": "Dexs",
+      "chains": [
+        "Cardano"
+      ],
+      "tvlUsd": 4240697,
+      "change1dPct": -1.26,
+      "change7dPct": -4.53,
+      "audits": 0,
+      "url": "https://dano.finance/",
+      "twitter": "DanoFinance",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1610668,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 24.9,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 81,
+      "slug": "kipseli",
+      "name": "Kipseli",
+      "category": "Dexs",
+      "chains": [
+        "Base",
+        "Ethereum",
+        "Binance",
+        "Robinhood Chain"
+      ],
+      "tvlUsd": 3567002,
+      "change1dPct": -1.13,
+      "change7dPct": 196.14,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1354790,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 39,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 82,
+      "slug": "initiadex",
+      "name": "InitiaDEX",
+      "category": "Dexs",
+      "chains": [
+        "Initia"
+      ],
+      "tvlUsd": 3540737,
+      "change1dPct": 24.92,
+      "change7dPct": 39.31,
+      "audits": 0,
+      "url": "https://app.initia.xyz/swap",
+      "twitter": "initia",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1344815,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 35,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 83,
+      "slug": "perpl",
+      "name": "Perpl",
+      "category": "Derivatives",
+      "chains": [
+        "Monad"
+      ],
+      "tvlUsd": 1480676,
+      "change1dPct": -4.96,
+      "change7dPct": -12.56,
+      "audits": 0,
+      "url": "https://perpl.xyz/",
+      "twitter": "perpltrade",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 1790172,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 22,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "TVL down -12.6% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 84,
+      "slug": "elfi-protocol",
+      "name": "ELFi Protocol",
+      "category": "Derivatives",
+      "chains": [
+        "Base",
+        "Arbitrum"
+      ],
+      "tvlUsd": 1314018,
+      "change1dPct": -0.14,
+      "change7dPct": -0.27,
+      "audits": 0,
+      "url": "",
+      "twitter": "ELFiProtocol",
+      "categoryMultiple": 1.209,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 1588679,
+      "impliedValueNote": "TVL x 1.21 (median mcap/TVL of tokenized Derivatives protocols, clamped 0.15-3)",
+      "score": 25.8,
+      "farmPlan": [
+        "Trade perps/options with modest size, several sessions",
+        "Provide liquidity to the counterparty vault if offered",
+        "Avoid wash trading: vary direction, size and timing",
+        "Use referral / season programs only via official links"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 85,
+      "slug": "goonfi",
+      "name": "GoonFi",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 3565784,
+      "change1dPct": -0.95,
+      "change7dPct": -0.68,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1354328,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 25.1,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 86,
+      "slug": "superearn",
+      "name": "SuperEarn",
+      "category": "Yield",
+      "chains": [
+        "Klaytn"
+      ],
+      "tvlUsd": 8899403,
+      "change1dPct": 1.93,
+      "change7dPct": -15.39,
+      "audits": 0,
+      "url": "https://superearn.io/",
+      "twitter": "SuperEarnX",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 1334910,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 24.6,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -15.4% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 87,
+      "slug": "nawa-protocol",
+      "name": "Nawa Protocol",
+      "category": "RWA",
+      "chains": [
+        "ZIGChain",
+        "Ethereum",
+        "CORE"
+      ],
+      "tvlUsd": 3972319,
+      "change1dPct": 0.02,
+      "change7dPct": -0.07,
+      "audits": 0,
+      "url": "https://nawa.finance/",
+      "twitter": "nawafinance",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 1259153,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 27.9,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 88,
+      "slug": "growihf",
+      "name": "GrowiHF",
+      "category": "Yield",
+      "chains": [
+        "Hyperliquid L1",
+        "Hibachi"
+      ],
+      "tvlUsd": 8320085,
+      "change1dPct": -1.86,
+      "change7dPct": -10.93,
+      "audits": 0,
+      "url": "https://hf.growi.fi/",
+      "twitter": "GrowiFinance",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 1248013,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 26.6,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -10.9% in 7d",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 89,
+      "slug": "capyfi",
+      "name": "Capyfi",
+      "category": "Lending",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "LaChain Network",
+        "World Chain"
+      ],
+      "tvlUsd": 3323259,
+      "change1dPct": -0.9,
+      "change7dPct": 1.22,
+      "audits": 0,
+      "url": "https://capyfi.com/",
+      "twitter": "CapyFi_Protocol",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 1076472,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 28.7,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 90,
+      "slug": "rif-on-chain",
+      "name": "RIF ON CHAIN",
+      "category": "Dual-Token Stablecoin",
+      "chains": [
+        "RSK"
+      ],
+      "tvlUsd": 11056763,
+      "change1dPct": -1.67,
+      "change7dPct": 18.96,
+      "audits": 0,
+      "url": "https://rifonchain.com/",
+      "twitter": "rocprotocol",
+      "categoryMultiple": 0.15,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 1658515,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Dual-Token Stablecoin protocols, clamped 0.15-3)",
+      "score": 34.2,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 91,
+      "slug": "eva-markets",
+      "name": "eva Markets",
+      "category": "RWA",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 3687343,
+      "change1dPct": -0.21,
+      "change7dPct": -18.32,
+      "audits": 0,
+      "url": "https://www.eva.markets",
+      "twitter": "eva_markets",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 1168821,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 20.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -18.3% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 92,
+      "slug": "verus-market",
+      "name": "Verus Market",
+      "category": "Dexs",
+      "chains": [
+        "Verus"
+      ],
+      "tvlUsd": 2948096,
+      "change1dPct": -0.38,
+      "change7dPct": -11.58,
+      "audits": 0,
+      "url": "https://eth.verusbridge.io/",
+      "twitter": "VerusCoin",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1119722,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 21.4,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -11.6% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 93,
+      "slug": "privacy-boost",
+      "name": "Privacy Boost",
+      "category": "Privacy",
+      "chains": [
+        "Base",
+        "Optimism",
+        "Soneium"
+      ],
+      "tvlUsd": 1815746,
+      "change1dPct": -0.25,
+      "change7dPct": 5.79,
+      "audits": 0,
+      "url": "https://www.privacyboost.io/",
+      "twitter": "PrivacyBoost",
+      "categoryMultiple": 0.662,
+      "peerCount": 3,
+      "confidence": "medium",
+      "impliedFdvUsd": 1202369,
+      "impliedValueNote": "TVL x 0.66 (median mcap/TVL of tokenized Privacy protocols, clamped 0.15-3)",
+      "score": 27.4,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 94,
+      "slug": "steer-protocol",
+      "name": "Steer Protocol",
+      "category": "Liquidity Manager",
+      "chains": [
+        "Binance",
+        "Katana",
+        "Flare",
+        "Base",
+        "Ethereum",
+        "Bittensor EVM",
+        "Polygon",
+        "Manta",
+        "Nibiru",
+        "Robinhood Chain",
+        "Mode",
+        "Metis",
+        "Arbitrum",
+        "Linea",
+        "Avalanche",
+        "Hyperliquid L1",
+        "Sonic",
+        "Zircuit",
+        "Sei",
+        "Optimism",
+        "Scroll",
+        "Celo",
+        "RSK",
+        "X Layer",
+        "Berachain",
+        "Telos",
+        "Mantle",
+        "Fantom",
+        "Filecoin",
+        "Unichain",
+        "ApeChain",
+        "Taiko",
+        "zkLink",
+        "Evmos",
+        "ThunderCore",
+        "Kava",
+        "Polygon zkEVM",
+        "Astar",
+        "Blast",
+        "Moonbeam",
+        "ZetaChain",
+        "Hemi",
+        "Saga",
+        "Ronin",
+        "Soneium"
+      ],
+      "tvlUsd": 10089924,
+      "change1dPct": -2.57,
+      "change7dPct": -11.06,
+      "audits": 0,
+      "url": "https://app.steer.finance",
+      "twitter": "steerprotocol",
+      "categoryMultiple": 0.15,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 1513489,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Liquidity Manager protocols, clamped 0.15-3)",
+      "score": 35,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -11.1% in 7d",
+        "No audits recorded on DefiLlama"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 95,
+      "slug": "stablehodl",
+      "name": "StableHodl",
+      "category": "Yield",
+      "chains": [
+        "Polygon",
+        "Ethereum",
+        "Binance",
+        "HeLa"
+      ],
+      "tvlUsd": 6360781,
+      "change1dPct": -0.01,
+      "change7dPct": 0.05,
+      "audits": 0,
+      "url": "https://stablehodl.com/",
+      "twitter": "StableHodl",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 954117,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 30.6,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 96,
+      "slug": "diamond-finance",
+      "name": "Diamond Finance",
+      "category": "Dexs",
+      "chains": [
+        "Bitkub"
+      ],
+      "tvlUsd": 2771271,
+      "change1dPct": -1.24,
+      "change7dPct": -6.25,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 1052562,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 22.5,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 97,
+      "slug": "thedeep",
+      "name": "TheDeep",
+      "category": "Liquidity Manager",
+      "chains": [
+        "Ink",
+        "Base",
+        "Flow",
+        "Celo",
+        "Binance",
+        "Katana",
+        "Polygon",
+        "Botanix",
+        "Hemi"
+      ],
+      "tvlUsd": 9544868,
+      "change1dPct": 0.26,
+      "change7dPct": -2.16,
+      "audits": 0,
+      "url": "https://app.thedeep.ink/",
+      "twitter": "TheDeep_xyz",
+      "categoryMultiple": 0.15,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 1431730,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Liquidity Manager protocols, clamped 0.15-3)",
+      "score": 37,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 98,
+      "slug": "kuma-protocol",
+      "name": "KUMA Protocol",
+      "category": "RWA",
+      "chains": [
+        "Ethereum",
+        "Linea",
+        "Polygon",
+        "Telos"
+      ],
+      "tvlUsd": 2996965,
+      "change1dPct": -0.75,
+      "change7dPct": 0,
+      "audits": 0,
+      "url": "https://kuma.bond",
+      "twitter": "kumaprotocol",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 949983,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 27.8,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 99,
+      "slug": "kea-credit",
+      "name": "Kea Credit",
+      "category": "RWA",
+      "chains": [
+        "Hedera"
+      ],
+      "tvlUsd": 2975875,
+      "change1dPct": 0,
+      "change7dPct": 0,
+      "audits": 0,
+      "url": "https://kea.credit",
+      "twitter": "keacredit",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 943298,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 24,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 100,
+      "slug": "o2-exchange",
+      "name": "O2 Exchange",
+      "category": "Dexs",
+      "chains": [
+        "Fuel"
+      ],
+      "tvlUsd": 2556772,
+      "change1dPct": -5.7,
+      "change7dPct": -8.08,
+      "audits": 0,
+      "url": "https://o2.app",
+      "twitter": "o2dotapp",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 971093,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 21.6,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 101,
+      "slug": "snuggle",
+      "name": "Snuggle",
+      "category": "Liquidity Manager",
+      "chains": [
+        "Base",
+        "Robinhood Chain",
+        "Arbitrum"
+      ],
+      "tvlUsd": 8840623,
+      "change1dPct": -1.97,
+      "change7dPct": -11.14,
+      "audits": 0,
+      "url": "https://snuggle.fi/",
+      "twitter": "SnuggleFi",
+      "categoryMultiple": 0.15,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 1326093,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Liquidity Manager protocols, clamped 0.15-3)",
+      "score": 28.1,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -11.1% in 7d",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 102,
+      "slug": "fluxbeam",
+      "name": "FluxBeam",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 2272319,
+      "change1dPct": 1.24,
+      "change7dPct": -7.38,
+      "audits": 0,
+      "url": "",
+      "twitter": "FluxBeamDEX",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 863054,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 21.2,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 103,
+      "slug": "mezzanine",
+      "name": "Mezzanine",
+      "category": "Yield",
+      "chains": [
+        "Ethereum",
+        "Solana"
+      ],
+      "tvlUsd": 5548626,
+      "change1dPct": -16.61,
+      "change7dPct": -17.2,
+      "audits": 0,
+      "url": "https://mezz.finance/",
+      "twitter": "mezzanine_fi",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 832294,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 23.1,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -17.2% in 7d",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 104,
+      "slug": "hadronfi",
+      "name": "HadronFi",
+      "category": "Dexs",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 2179319,
+      "change1dPct": -0.52,
+      "change7dPct": 0.6,
+      "audits": 0,
+      "url": "",
+      "twitter": "Hadron_Fi",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 827732,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 23,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 105,
+      "slug": "privacy-cash",
+      "name": "Privacy Cash",
+      "category": "Privacy",
+      "chains": [
+        "Solana",
+        "Base",
+        "Ethereum",
+        "Robinhood Chain",
+        "Binance"
+      ],
+      "tvlUsd": 1415305,
+      "change1dPct": -3.07,
+      "change7dPct": -13.79,
+      "audits": 0,
+      "url": "https://privacycash.org/",
+      "twitter": "theprivacycash",
+      "categoryMultiple": 0.662,
+      "peerCount": 3,
+      "confidence": "medium",
+      "impliedFdvUsd": 937201,
+      "impliedValueNote": "TVL x 0.66 (median mcap/TVL of tokenized Privacy protocols, clamped 0.15-3)",
+      "score": 23.8,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -13.8% in 7d",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 106,
+      "slug": "shield-swap",
+      "name": "Shield Swap",
+      "category": "Dexs",
+      "chains": [
+        "Aleo"
+      ],
+      "tvlUsd": 2046529,
+      "change1dPct": -2.58,
+      "change7dPct": -6.45,
+      "audits": 0,
+      "url": "https://shield.fi/",
+      "twitter": "ShieldFi",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 777296,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 21,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 107,
+      "slug": "oroswap",
+      "name": "OroSwap",
+      "category": "Dexs",
+      "chains": [
+        "ZIGChain"
+      ],
+      "tvlUsd": 1936826,
+      "change1dPct": -4.61,
+      "change7dPct": 1.78,
+      "audits": 0,
+      "url": "https://www.oroswap.org",
+      "twitter": "oroswap",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 735630,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 22.8,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 108,
+      "slug": "takara-lend",
+      "name": "Takara Lend",
+      "category": "Lending",
+      "chains": [
+        "Sei"
+      ],
+      "tvlUsd": 2371873,
+      "change1dPct": -2.09,
+      "change7dPct": -16.01,
+      "audits": 0,
+      "url": "https://app.takaralend.com/",
+      "twitter": "TakaraLend",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 768298,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 19,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "TVL down -16.0% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 109,
+      "slug": "gala-swap",
+      "name": "Gala Swap",
+      "category": "Dexs",
+      "chains": [
+        "Gala"
+      ],
+      "tvlUsd": 1986603,
+      "change1dPct": -1.5,
+      "change7dPct": -11.62,
+      "audits": 0,
+      "url": "https://swap.gala.com/",
+      "twitter": "GoGalaGames",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 754536,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 19.5,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -11.6% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 110,
+      "slug": "meld-gold",
+      "name": "Meld Gold",
+      "category": "RWA",
+      "chains": [
+        "Algorand"
+      ],
+      "tvlUsd": 2226028,
+      "change1dPct": -2.46,
+      "change7dPct": -2.31,
+      "audits": 0,
+      "url": "https://meld.gold",
+      "twitter": "meldgold",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 705611,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 22.1,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 111,
+      "slug": "moveposition",
+      "name": "MovePosition",
+      "category": "Lending",
+      "chains": [
+        "Movement"
+      ],
+      "tvlUsd": 2164906,
+      "change1dPct": -0.06,
+      "change7dPct": -0.21,
+      "audits": 0,
+      "url": "https://app.moveposition.xyz",
+      "twitter": "MovePosition",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 701257,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 22.5,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 112,
+      "slug": "bitflow",
+      "name": "Bitflow",
+      "category": "Dexs",
+      "chains": [
+        "Stacks"
+      ],
+      "tvlUsd": 1872042,
+      "change1dPct": -4.68,
+      "change7dPct": -16.46,
+      "audits": 0,
+      "url": "https://www.bitflow.finance/",
+      "twitter": "Bitflow_Finance",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 711024,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 18,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -16.5% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 113,
+      "slug": "surge-credit",
+      "name": "Surge Credit",
+      "category": "Lending",
+      "chains": [
+        "Bitcoin",
+        "Base"
+      ],
+      "tvlUsd": 1828674,
+      "change1dPct": -6.39,
+      "change7dPct": 33.86,
+      "audits": 0,
+      "url": "https://surge.credit",
+      "twitter": "surge_credit",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 592345,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 31.5,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 114,
+      "slug": "vectis-finance",
+      "name": "Vectis Finance",
+      "category": "Yield",
+      "chains": [
+        "Ethereum",
+        "Solana"
+      ],
+      "tvlUsd": 4177185,
+      "change1dPct": -0.85,
+      "change7dPct": -1.12,
+      "audits": 0,
+      "url": "https://vectis.finance",
+      "twitter": "vectis_finance",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 626578,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 25.8,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 115,
+      "slug": "kumbaya",
+      "name": "Kumbaya",
+      "category": "Dexs",
+      "chains": [
+        "MegaETH"
+      ],
+      "tvlUsd": 1716188,
+      "change1dPct": -1.46,
+      "change7dPct": 0.64,
+      "audits": 0,
+      "url": "https://www.kumbaya.xyz/",
+      "twitter": "kumbaya_xyz",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 651829,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 21.9,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 116,
+      "slug": "narausd",
+      "name": "NaraUSD",
+      "category": "RWA",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 2005655,
+      "change1dPct": 0,
+      "change7dPct": 0.21,
+      "audits": 0,
+      "url": "https://www.nara.io",
+      "twitter": "nara_usd",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 635756,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 22.2,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 117,
+      "slug": "kava-mint",
+      "name": "Kava Mint",
+      "category": "CDP",
+      "chains": [
+        "Kava"
+      ],
+      "tvlUsd": 3927914,
+      "change1dPct": -4.18,
+      "change7dPct": -46.45,
+      "audits": 0,
+      "url": "https://www.kava.io/",
+      "twitter": "KAVA_CHAIN",
+      "categoryMultiple": 0.196,
+      "peerCount": 7,
+      "confidence": "medium",
+      "impliedFdvUsd": 768638,
+      "impliedValueNote": "TVL x 0.20 (median mcap/TVL of tokenized CDP protocols, clamped 0.15-3)",
+      "score": 19.8,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -46.4% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 118,
+      "slug": "cantex",
+      "name": "Cantex",
+      "category": "Dexs",
+      "chains": [
+        "Canton"
+      ],
+      "tvlUsd": 1673210,
+      "change1dPct": -1.76,
+      "change7dPct": -1.84,
+      "audits": 0,
+      "url": "https://cantex.io",
+      "twitter": "Cantex_io",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 635505,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 21.1,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 119,
+      "slug": "twyne",
+      "name": "Twyne",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 1619344,
+      "change1dPct": -4.15,
+      "change7dPct": 126.96,
+      "audits": 0,
+      "url": "https://twyne.xyz/",
+      "twitter": "twynexyz",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 524539,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 31.2,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 120,
+      "slug": "textile-fx",
+      "name": "Textile FX",
+      "category": "Dexs",
+      "chains": [
+        "Celo",
+        "Binance",
+        "Ethereum",
+        "Base",
+        "Polygon"
+      ],
+      "tvlUsd": 1468318,
+      "change1dPct": -0.02,
+      "change7dPct": -1.68,
+      "audits": 0,
+      "url": "https://app.textilecredit.com",
+      "twitter": "Textileprotocol",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 557685,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 25.6,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 121,
+      "slug": "alpend",
+      "name": "Alpend",
+      "category": "Lending",
+      "chains": [
+        "Canton"
+      ],
+      "tvlUsd": 1764030,
+      "change1dPct": -2.97,
+      "change7dPct": 4.21,
+      "audits": 0,
+      "url": "https://alpend.com",
+      "twitter": "alpendhq",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 571405,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 22.6,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 122,
+      "slug": "tangent-finance",
+      "name": "Tangent Finance",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 1804428,
+      "change1dPct": 16.84,
+      "change7dPct": -3.94,
+      "audits": 0,
+      "url": "https://app.tangent.finance/",
+      "twitter": "Tangent_fi",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 584491,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 20.7,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 123,
+      "slug": "faiyah-staking",
+      "name": "Faiyah Staking",
+      "category": "Yield",
+      "chains": [
+        "Xphere"
+      ],
+      "tvlUsd": 3637194,
+      "change1dPct": -2.51,
+      "change7dPct": 5.21,
+      "audits": 0,
+      "url": "",
+      "twitter": "",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 545579,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 25.5,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 124,
+      "slug": "quarry",
+      "name": "Quarry",
+      "category": "Yield",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 3802926,
+      "change1dPct": -4.16,
+      "change7dPct": -9.92,
+      "audits": 0,
+      "url": "https://quarry.so",
+      "twitter": "quarryprotocol",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 570439,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 21.9,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 125,
+      "slug": "omnibtc",
+      "name": "OmniBTC",
+      "category": "Lending",
+      "chains": [
+        "Sui",
+        "Base",
+        "Arbitrum",
+        "Ethereum",
+        "Polygon",
+        "Optimism",
+        "Avalanche",
+        "Binance"
+      ],
+      "tvlUsd": 1600235,
+      "change1dPct": -1.06,
+      "change7dPct": -3.41,
+      "audits": 0,
+      "url": "https://www.omnibtc.finance",
+      "twitter": "OmniBTC",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 518349,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 29,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 126,
+      "slug": "frontier-finance",
+      "name": "Frontier Finance",
+      "category": "Dexs",
+      "chains": [
+        "Monad",
+        "Ethereum",
+        "Base"
+      ],
+      "tvlUsd": 1473054,
+      "change1dPct": -0.33,
+      "change7dPct": -4.57,
+      "audits": 0,
+      "url": "",
+      "twitter": "frontier_fi",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 559484,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 22.4,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 127,
+      "slug": "hiyield",
+      "name": "HiYield",
+      "category": "RWA",
+      "chains": [
+        "Avalanche",
+        "Canto"
+      ],
+      "tvlUsd": 1731181,
+      "change1dPct": 0.01,
+      "change7dPct": 0.06,
+      "audits": 0,
+      "url": "https://www.hiyield.xyz",
+      "twitter": "hiyield_xyz",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 548753,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 22.7,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 128,
+      "slug": "travessia-credit",
+      "name": "Travessia Credit",
+      "category": "RWA",
+      "chains": [
+        "Avalanche",
+        "Ethereum",
+        "Polygon",
+        "Monad",
+        "Base"
+      ],
+      "tvlUsd": 1645188,
+      "change1dPct": 0.01,
+      "change7dPct": 0.32,
+      "audits": 0,
+      "url": "https://www.travessiacredit.com/",
+      "twitter": "TravessiaCredit",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 521495,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 26.3,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 129,
+      "slug": "arkis",
+      "name": "Arkis",
+      "category": "Lending",
+      "chains": [
+        "Ethereum",
+        "Hyperliquid L1"
+      ],
+      "tvlUsd": 1685672,
+      "change1dPct": 0,
+      "change7dPct": 0.01,
+      "audits": 0,
+      "url": "https://www.arkis.xyz/",
+      "twitter": "ArkisXYZ",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 546024,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 22.6,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 130,
+      "slug": "magma",
+      "name": "Magma",
+      "category": "Dexs",
+      "chains": [
+        "Sui"
+      ],
+      "tvlUsd": 1517953,
+      "change1dPct": -0.66,
+      "change7dPct": -10.2,
+      "audits": 0,
+      "url": "https://magmafinance.io/",
+      "twitter": "Magma_Finance",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 576537,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 18.6,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -10.2% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 131,
+      "slug": "glowswap",
+      "name": "GlowSwap",
+      "category": "Dexs",
+      "chains": [
+        "BSquared"
+      ],
+      "tvlUsd": 1448831,
+      "change1dPct": -5.81,
+      "change7dPct": -12.46,
+      "audits": 0,
+      "url": "https://glowswap.io",
+      "twitter": "glow_swap",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 550283,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 17.8,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -12.5% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 132,
+      "slug": "beam-swap",
+      "name": "Beam Swap",
+      "category": "Dexs",
+      "chains": [
+        "Beam"
+      ],
+      "tvlUsd": 1347480,
+      "change1dPct": -1.33,
+      "change7dPct": 0.33,
+      "audits": 0,
+      "url": "https://swap.onbeam.com/",
+      "twitter": "BuildOnBeam",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 511789,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 20.7,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 133,
+      "slug": "rex-staking",
+      "name": "REX Staking",
+      "category": "Lending",
+      "chains": [
+        "Telos"
+      ],
+      "tvlUsd": 1602359,
+      "change1dPct": 0.97,
+      "change7dPct": -9.66,
+      "audits": 0,
+      "url": "https://eosauthority.com/rex",
+      "twitter": "EOSauthority",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 519037,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 18.7,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 134,
+      "slug": "elfomofi",
+      "name": "ElfomoFi",
+      "category": "Dexs",
+      "chains": [
+        "Base",
+        "Binance"
+      ],
+      "tvlUsd": 1291557,
+      "change1dPct": 0,
+      "change7dPct": 1.6,
+      "audits": 0,
+      "url": "https://elfomo.fi/",
+      "twitter": "elfomo_fi",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 490549,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 22,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 135,
+      "slug": "init-capital",
+      "name": "INIT Capital",
+      "category": "Lending",
+      "chains": [
+        "Mantle",
+        "Blast"
+      ],
+      "tvlUsd": 1486784,
+      "change1dPct": -0.85,
+      "change7dPct": -3.57,
+      "audits": 0,
+      "url": "https://app.init.capital",
+      "twitter": "InitCapital_",
+      "categoryMultiple": 0.324,
+      "peerCount": 18,
+      "confidence": "high",
+      "impliedFdvUsd": 481600,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized Lending protocols, clamped 0.15-3)",
+      "score": 21.1,
+      "farmPlan": [
+        "Supply a major asset and borrow against it (keep health factor > 1.5)",
+        "Maintain the position 30+ days; top up monthly",
+        "Try every market/chain the protocol supports",
+        "Repay and re-borrow once to show repeat usage"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 136,
+      "slug": "troves",
+      "name": "Troves",
+      "category": "Yield",
+      "chains": [
+        "Starknet"
+      ],
+      "tvlUsd": 3162405,
+      "change1dPct": -2.54,
+      "change7dPct": -6.56,
+      "audits": 0,
+      "url": "https://www.troves.fi/",
+      "twitter": "trovesfi",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 474361,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 21.9,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 137,
+      "slug": "vaulta-ram",
+      "name": "Vaulta RAM",
+      "category": "Dexs",
+      "chains": [
+        "EOS"
+      ],
+      "tvlUsd": 1295317,
+      "change1dPct": -2,
+      "change7dPct": -11.97,
+      "audits": 0,
+      "url": "",
+      "twitter": "Vaulta_",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 491977,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 17.4,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "TVL down -12.0% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 138,
+      "slug": "singularx",
+      "name": "SingularX",
+      "category": "Dexs",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 1257730,
+      "change1dPct": -4.13,
+      "change7dPct": -8.36,
+      "audits": 0,
+      "url": "",
+      "twitter": "realSingularX",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 477701,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 18.2,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 139,
+      "slug": "tradecraft",
+      "name": "Tradecraft",
+      "category": "Dexs",
+      "chains": [
+        "Canton"
+      ],
+      "tvlUsd": 1172334,
+      "change1dPct": -1.99,
+      "change7dPct": -2.63,
+      "audits": 0,
+      "url": "",
+      "twitter": "TradecraftFi",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 445267,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 19.3,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 140,
+      "slug": "ensuro",
+      "name": "Ensuro",
+      "category": "Insurance",
+      "chains": [
+        "Ethereum",
+        "Polygon"
+      ],
+      "tvlUsd": 2425549,
+      "change1dPct": -4,
+      "change7dPct": -3.79,
+      "audits": 0,
+      "url": "https://ensuro.co",
+      "twitter": "Ensuroproject",
+      "categoryMultiple": 0.289,
+      "peerCount": 0,
+      "confidence": "low",
+      "impliedFdvUsd": 700810,
+      "impliedValueNote": "TVL x 0.29 (median mcap/TVL of tokenized Insurance protocols, clamped 0.15-3)",
+      "score": 23.2,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 141,
+      "slug": "dswap",
+      "name": "Dswap",
+      "category": "Dexs",
+      "chains": [
+        "ENI"
+      ],
+      "tvlUsd": 1153180,
+      "change1dPct": -0.52,
+      "change7dPct": 0.27,
+      "audits": 0,
+      "url": "https://daoaas.io/swap",
+      "twitter": "DAOaaS_Official",
+      "categoryMultiple": 0.38,
+      "peerCount": 22,
+      "confidence": "high",
+      "impliedFdvUsd": 437992,
+      "impliedValueNote": "TVL x 0.38 (median mcap/TVL of tokenized Dexs protocols, clamped 0.15-3)",
+      "score": 19.9,
+      "farmPlan": [
+        "Swap on the protocol weekly (vary pairs and size)",
+        "Provide LP in a core pool and keep it for 30+ days",
+        "Use limit orders / perps if offered",
+        "Vote or delegate if a points/governance program opens"
+      ],
+      "risks": [
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 142,
+      "slug": "international-stable-currency",
+      "name": "International Stable Currency",
+      "category": "RWA",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 1351179,
+      "change1dPct": -9.52,
+      "change7dPct": -44.16,
+      "audits": 0,
+      "url": "",
+      "twitter": "ISC_money",
+      "categoryMultiple": 0.317,
+      "peerCount": 10,
+      "confidence": "high",
+      "impliedFdvUsd": 428299,
+      "impliedValueNote": "TVL x 0.32 (median mcap/TVL of tokenized RWA protocols, clamped 0.15-3)",
+      "score": 15.3,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -44.2% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 143,
+      "slug": "llamapay",
+      "name": "LlamaPay",
+      "category": "Payments",
+      "chains": [
+        "Binance",
+        "Arbitrum",
+        "Ethereum",
+        "Base",
+        "Optimism",
+        "xDai",
+        "Sonic",
+        "Polygon",
+        "Avalanche",
+        "Fantom",
+        "Metis",
+        "Scroll",
+        "Berachain",
+        "Meter",
+        "Blast",
+        "Cronos",
+        "Fraxtal",
+        "Linea",
+        "Mantle",
+        "Zora",
+        "Mode",
+        "Polygon zkEVM"
+      ],
+      "tvlUsd": 2342844,
+      "change1dPct": 0.99,
+      "change7dPct": 14.91,
+      "audits": 0,
+      "url": "https://llamapay.io",
+      "twitter": "llamapay_io",
+      "categoryMultiple": 0.201,
+      "peerCount": 2,
+      "confidence": "low",
+      "impliedFdvUsd": 470515,
+      "impliedValueNote": "TVL x 0.20 (median mcap/TVL of tokenized Payments protocols, clamped 0.15-3)",
+      "score": 34.8,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 144,
+      "slug": "llama-airforce",
+      "name": "Llama Airforce",
+      "category": "Yield",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 2068484,
+      "change1dPct": 1.87,
+      "change7dPct": -16.78,
+      "audits": 0,
+      "url": "https://llama.airforce",
+      "twitter": "0xAlunara",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 310273,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 17.3,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -16.8% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 145,
+      "slug": "btcd",
+      "name": "BTCD",
+      "category": "Yield",
+      "chains": [
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "tvlUsd": 1772429,
+      "change1dPct": -7.17,
+      "change7dPct": -2.44,
+      "audits": 0,
+      "url": "https://btcd.fi/",
+      "twitter": "BTCDofficial",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 265864,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 21.4,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 146,
+      "slug": "tokenworks",
+      "name": "TokenWorks",
+      "category": "NFT Automated Strategies",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 1447930,
+      "change1dPct": -7.9,
+      "change7dPct": -11.89,
+      "audits": 0,
+      "url": "https://www.nftstrategy.fun/",
+      "twitter": "token_works",
+      "categoryMultiple": 0.289,
+      "peerCount": 0,
+      "confidence": "low",
+      "impliedFdvUsd": 418348,
+      "impliedValueNote": "TVL x 0.29 (median mcap/TVL of tokenized NFT Automated Strategies protocols, clamped 0.15-3)",
+      "score": 17.5,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -11.9% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 147,
+      "slug": "djed-stablecoin",
+      "name": "Djed Stablecoin",
+      "category": "Dual-Token Stablecoin",
+      "chains": [
+        "Cardano"
+      ],
+      "tvlUsd": 2660688,
+      "change1dPct": -2.72,
+      "change7dPct": -10.95,
+      "audits": 0,
+      "url": "",
+      "twitter": "DjedAlliance",
+      "categoryMultiple": 0.15,
+      "peerCount": 1,
+      "confidence": "low",
+      "impliedFdvUsd": 399103,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Dual-Token Stablecoin protocols, clamped 0.15-3)",
+      "score": 19.9,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "TVL down -10.9% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 148,
+      "slug": "cabal",
+      "name": "Cabal",
+      "category": "Governance Incentives",
+      "chains": [
+        "Initia",
+        "Cabal",
+        "Strat"
+      ],
+      "tvlUsd": 1183226,
+      "change1dPct": -6.12,
+      "change7dPct": 32.06,
+      "audits": 0,
+      "url": "https://thecabal.xyz",
+      "twitter": "CabalFDN",
+      "categoryMultiple": 0.289,
+      "peerCount": 0,
+      "confidence": "low",
+      "impliedFdvUsd": 341868,
+      "impliedValueNote": "TVL x 0.29 (median mcap/TVL of tokenized Governance Incentives protocols, clamped 0.15-3)",
+      "score": 30,
+      "farmPlan": [
+        "Use the core product weekly with real, varied activity",
+        "Keep funds deposited 30+ days where applicable",
+        "Try each chain/feature the protocol ships",
+        "Join official community channels and testnet/beta programs",
+        "Never Sybil: one genuine wallet, no wash volume"
+      ],
+      "risks": [
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 149,
+      "slug": "reflect-tranches",
+      "name": "Reflect Tranches",
+      "category": "Yield",
+      "chains": [
+        "Solana"
+      ],
+      "tvlUsd": 1668489,
+      "change1dPct": -1.88,
+      "change7dPct": -41.98,
+      "audits": 0,
+      "url": "https://tranches.reflect.money/",
+      "twitter": "reflectmoney",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 250273,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 15.4,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -42.0% in 7d",
+        "Single-chain concentration",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    },
+    {
+      "rank": 150,
+      "slug": "zircuit-finance",
+      "name": "Zircuit Finance",
+      "category": "Yield",
+      "chains": [
+        "Base",
+        "Ethereum"
+      ],
+      "tvlUsd": 1284720,
+      "change1dPct": -0.07,
+      "change7dPct": -13.95,
+      "audits": 0,
+      "url": "https://finance.zircuit.com/",
+      "twitter": "Zircuit",
+      "categoryMultiple": 0.15,
+      "peerCount": 15,
+      "confidence": "high",
+      "impliedFdvUsd": 192708,
+      "impliedValueNote": "TVL x 0.15 (median mcap/TVL of tokenized Yield protocols, clamped 0.15-3)",
+      "score": 17,
+      "farmPlan": [
+        "Deposit into a flagship vault",
+        "Compound rewards weekly",
+        "Spread across 2-3 vaults/chains",
+        "Keep a balance through a full month"
+      ],
+      "risks": [
+        "TVL down -14.0% in 7d",
+        "No audits recorded on DefiLlama",
+        "Small TVL: launch value is speculative"
+      ],
+      "whyTokenless": "DefiLlama records no symbol, no CoinGecko id and no market cap; not a wrapped/staked product category and no parent protocol."
+    }
+  ]
+}
