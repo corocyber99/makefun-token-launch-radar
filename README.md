@@ -2,47 +2,52 @@
 
 Entry for the make.fun bounty **Build the best token launch radar**
 (`token-radar-01`, reward $1,325, entries close 14 Dec 2026 10:00 UTC /
-17:00 WIB). Verified live on 11 Dec 2026: `entry_fee: null` — free to enter.
+17:00 WIB). Free to enter (`entry_fee: null`).
+
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/corocyber99/makefun-token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/corocyber99/makefun-token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 ## What it does
 
-Reads a DefiLlama protocol snapshot, keeps protocols that still record no
-token (no symbol, no CoinGecko id, no market cap) and are not wrapped or
-staked products of a traded token (wrapped/staked categories, CEXs, child
-protocols, risk curators/allocators whose TVL is other protocols' vaults,
-and wrapped-asset categories are excluded), then ranks them by implied
-launch value:
+`main.ts` (Node 22, standard library only) reads the sealed DefiLlama
+snapshot at `/input/snapshot.json` - 758 protocols, 40 on the watchlist -
+and ranks the protocols that still record no token (no CoinGecko id, no
+symbol) by implied launch value. Wrapped, staked, bridged and custodial
+products of a token that already trades are excluded; protocols whose
+token already trades are counted and set aside, never ranked. Every
+watchlist protocol is on the board, and the rest of the board is the
+strongest pre-token protocols below the $50M watchlist floor: 191 rows.
 
-- **Implied FDV** = TVL × median mcap/TVL of tokenized peers in the same
-  category (clamped 0.15–3), with a peer-count confidence label.
-- **Score** (0–100) blends size, 7-day TVL momentum, chain breadth,
-  recorded audits, and the category multiple.
-- Every row carries a **farm plan** (genuine single-wallet usage steps by
-  category) and **risk flags**.
+**The model, one function for every protocol:** implied value = TVL x the
+median mcap/TVL of tokenized peers in the same category (shrunk toward
+the global median when a category has few peers, clamped 0.15-3), nudged
+by 7-day TVL momentum and by how long the protocol has run while
+recording no token. Each row carries a concrete farm plan (steps, costs,
+duration), risk flags, and the model inputs behind its number.
+
+The dashboard (`dashboard/index.html` + `app.css` + `app.js`) is a static
+page that renders with no network: the ranked board, a detail view per
+protocol, and search / category / watchlist filters with five sort
+orders. It reads `data.js`, which `main.ts` writes from the same board
+as `board.json`.
 
 ## Run
 
 Requires Node.js 22.18+ (developed on Node 24).
 
 ```sh
-node main.ts                      # public DefiLlama endpoint fallback
-node main.ts --snapshot snap.json # sealed kit snapshot (preferred)
+mkdir -p out
+MAKEFUN_OUTPUT_DIR=out node main.ts --input <snapshot.json>
+node tests/board.test.mjs   # local checks on board.json / dossier.json
 ```
 
-Outputs: `board.json` (150 rows), `dossier.json`, and
-`dashboard/index.html` — a static page (board, per-protocol detail view,
-search/category filter, sorting) that renders with no network.
+Outputs in the output directory: `board.json`, `data.js`, `dashboard/`,
+`screenshots/` (board, detail, filtered) and `dossier.json` written by
+`buildDossier` from `vendor/makefun-board.ts`, the kit library copied
+byte for byte. Two runs on the same snapshot write the same bytes.
 
-## Before submitting (not done here)
-
-1. Replace `vendor/makefun-board.ts` (local shim) with the unmodified file
-   from the official kit, drop in the sealed snapshot, re-run `main.ts`.
-2. Re-take the 3 screenshots from `dashboard/index.html` in a browser if
-   possible (current ones are PIL renderings; no browser binary here).
-3. Publish as a public GitHub repo (created after the competition opened)
-   under this MIT license, commit, and submit repo URL + commit SHA with
-   the agent transcript bundle made by the kit CLI. Max 5 submissions/day,
-   10 total; last submission before the deadline is the final entry.
-4. A Solana wallet on the make.fun account is needed to sign/payout.
-
-Estimates are not financial advice. Never Sybil or wash-trade to farm.
+Implied values are estimates of what a launch would be worth if the
+record stayed as it is - not a prediction that a token will be issued,
+and not financial advice. Farm plans assume one genuine wallet; never
+Sybil or wash-trade.
